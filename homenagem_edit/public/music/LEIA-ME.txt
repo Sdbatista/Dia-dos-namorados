@@ -1,0 +1,5 @@
+Coloque a música romantica nestá pasta com o nome:
+
+nossa-música.mp3
+
+Observação: em celulares, a música só toca depois do primeiro toque na tela. Isso e uma regra dos navegadores, e a página já está preparada para isso.

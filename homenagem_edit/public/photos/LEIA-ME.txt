@@ -1,0 +1,4 @@
+As fotos de vocês já foram colocadas nestá pasta como nos-01.jpg a nos-09.jpg.
+
+Para trocar alguma foto depois, substitua o arquivo mantendo o mesmo nome ou altere
+os caminhos no array "photos" em app/page.tsx.
